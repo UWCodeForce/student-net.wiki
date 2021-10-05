@@ -32,7 +32,9 @@ git clone https://github.com/UWCodeForce/student-net.git
 Once you have cloned the repository, you should have a folder called 'student-net' where you downloaded the codebase to. Navigate inside that folder.
 `cd student-net`
 Inside of this folder, you will notice some files with the word "Docker" in them. You won't need to touch these to setup the environment, but just note where they are. Once you are in the folder with 'docker-compose.yml' you will need to run the command
-`docker-compose up -d`
+```sh
+docker-compose up -d
+```
 Which will tell Docker to setup a virtual instance of our development environment with the 'docker-compose.yml' configuration. The -d just tells docker to run _detached_, which means you will be able to keep it running without closing that terminal window. If you are having trouble, trying running without the -d argument in order to see what's going on.
 
 That should be it! At this point you should hopefully be able to navigate to http://localhost:3000 and see the basic web server running!
