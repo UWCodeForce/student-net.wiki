@@ -23,7 +23,9 @@ Install Docker Desktop for Mac following the guide [here](https://docs.docker.co
 Once you've got all the software above installed, you will need to use Git to "clone" our codebase or repository. This will download the most recent version of our codebase and make a copy on your computer.
 Once you have Git installed, you should have the ability to use the "git" command in your command line. _Note that depending on how you installed it on Windows, you may have to use Git bash, which can be easily accessed by right clicking inside a folder and choosing Git bash_
 To clone the respository, navigate to where you want to store the codebase and enter the following command:
-```git clone https://github.com/UWCodeForce/student-net.git```
+```sh
+git clone https://github.com/UWCodeForce/student-net.git
+```
 
 # Setting up the dev environment
 Once you have cloned the repository, you should have a folder called 'student-net' where you downloaded the codebase to. Navigate inside that folder.
@@ -37,11 +39,17 @@ That should be it! At this point you should hopefully be able to navigate to htt
 # Starting and Stopping the Development Environment
 ## Starting docker
 To start the docker container(s), navigate to the root of your repository (student-net) and run
-```docker-compose up -d```
+```sh
+docker-compose up -d
+```
 
 ## Stopping docker
 To stop the containers, navigate to the root of your repository (student-net) and run
-```docker-compose stop```
+```sh
+docker-compose stop
+```
 
 If for some reason you need to remove the containers created by student-net, run
-```docker-compose down```
+```sh
+docker-compose down
+```
