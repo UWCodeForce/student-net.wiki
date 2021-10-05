@@ -33,3 +33,15 @@ Inside of this folder, you will notice some files with the word "Docker" in them
 Which will tell Docker to setup a virtual instance of our development environment with the 'docker-compose.yml' configuration. The -d just tells docker to run _detached_, which means you will be able to keep it running without closing that terminal window. If you are having trouble, trying running without the -d argument in order to see what's going on.
 
 That should be it! At this point you should hopefully be able to navigate to http://localhost:3000 and see the basic web server running!
+
+# Starting and Stopping the Development Environment
+## Starting docker
+To start the docker container(s), navigate to the root of your repository (student-net) and run
+`docker-compose up -d`
+
+## Stopping docker
+To stop the containers, navigate to the root of your repository (student-net) and run
+`docker-compose stop`
+
+If for some reason you need to remove the containers created by student-net, run
+`docker-compose down`
