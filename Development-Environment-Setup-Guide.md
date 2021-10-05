@@ -1,5 +1,5 @@
 # Pre-Requisites 
-# Git
+## Git
 ## Windows
 Install Git on your system from [here](https://git-scm.com/download/win). You will probably want the 64-bit version.
 
@@ -9,7 +9,7 @@ Install Git on your mac [here](https://git-scm.com/download/mac).
 ## Linux
 Install Git on your linux distribution [here](https://git-scm.com/download/linux)
 
-# Docker
+## Docker
 ## WSL2 (Windows only)
 You will need WSL2 installed on Windows 10 for Docker to work. WSL2 is the Windows Subsystem for Linux, allowing the linux kernel to run alongside Windows, so you can have the best of both worlds! Note that this doesn't actually modify your OS or boot, it just enables a feature built into Windows 10 :)
 
