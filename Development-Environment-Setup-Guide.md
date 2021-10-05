@@ -1,5 +1,6 @@
 # Pre-Requisites 
 ## Git
+[What is Git?](https://www.youtube.com/watch?v=8JJ101D3knE)
 ## Windows
 Install Git on your system from [here](https://git-scm.com/download/win). You will probably want the 64-bit version.
 
